@@ -1,0 +1,47 @@
+[
+  {
+    "id": "ipt:big-buck-bunny",
+    "type": "movie",
+    "name": "Big Buck Bunny",
+    "poster": "https://placehold.co/300x450/1f2937/ffffff/png?text=Big+Buck+Bunny",
+    "genres": ["Animazione", "Commedia"],
+    "releaseInfo": "2008",
+    "runtime": "10 min",
+    "description": "Un coniglio gigante e pacifico decide di vendicarsi di tre roditori dispettosi."
+  },
+  {
+    "id": "ipt:sintel",
+    "type": "movie",
+    "name": "Sintel",
+    "poster": "https://placehold.co/300x450/1f2937/ffffff/png?text=Sintel",
+    "genres": ["Animazione", "Fantasy"],
+    "releaseInfo": "2010",
+    "runtime": "15 min",
+    "description": "Una giovane guerriera attraversa terre ostili per ritrovare il suo cucciolo di drago."
+  },
+  {
+    "id": "ipt:tears-of-steel",
+    "type": "movie",
+    "name": "Tears of Steel",
+    "poster": "https://placehold.co/300x450/1f2937/ffffff/png?text=Tears+of+Steel",
+    "genres": ["Fantascienza"],
+    "releaseInfo": "2012",
+    "runtime": "12 min",
+    "description": "Ad Amsterdam, scienziati e guerrieri tentano di salvare il mondo da un esercito di robot."
+  },
+  {
+    "id": "ipt:serie-esempio",
+    "type": "series",
+    "name": "Serie di esempio",
+    "poster": "https://placehold.co/300x450/1f2937/ffffff/png?text=Serie+di+esempio",
+    "genres": ["Documentario"],
+    "releaseInfo": "2025-2026",
+    "description": "Serie segnaposto per verificare stagioni, episodi e flussi.",
+    "videos": [
+      { "id": "ipt:serie-esempio:1:1", "title": "Pilota", "season": 1, "episode": 1, "released": "2025-01-10T00:00:00.000Z" },
+      { "id": "ipt:serie-esempio:1:2", "title": "Secondo episodio", "season": 1, "episode": 2, "released": "2025-01-17T00:00:00.000Z" },
+      { "id": "ipt:serie-esempio:2:1", "title": "Ritorno", "season": 2, "episode": 1, "released": "2026-01-09T00:00:00.000Z" },
+      { "id": "ipt:serie-esempio:2:2", "title": "Finale", "season": 2, "episode": 2, "released": "2026-01-16T00:00:00.000Z" }
+    ]
+  }
+]

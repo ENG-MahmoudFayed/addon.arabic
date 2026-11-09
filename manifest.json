@@ -1,0 +1,33 @@
+{
+  "id": "org.ipt.stremio",
+  "version": "1.0.0",
+  "name": "IPT",
+  "description": "Cataloghi personalizzati e flussi aggregati da più provider.",
+  "resources": [
+    "catalog",
+    { "name": "meta", "types": ["movie", "series"], "idPrefixes": ["ipt:"] },
+    { "name": "stream", "types": ["movie", "series"], "idPrefixes": ["ipt:", "tt", "tmdb:"] }
+  ],
+  "types": ["movie", "series"],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "ipt-movies",
+      "name": "IPT Film",
+      "extra": [
+        { "name": "search", "isRequired": false },
+        { "name": "genre", "isRequired": false, "options": ["Animazione", "Commedia", "Fantasy", "Fantascienza"] },
+        { "name": "skip", "isRequired": false }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "ipt-series",
+      "name": "IPT Serie",
+      "extra": [
+        { "name": "search", "isRequired": false },
+        { "name": "skip", "isRequired": false }
+      ]
+    }
+  ]
+}
